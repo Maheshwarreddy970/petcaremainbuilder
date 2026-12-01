@@ -1,655 +1,1082 @@
 {
-  "insights": {
-    "items": [
-      {
-        "title": "Casi's Double the Love Litter is Here!",
-        "date": "Oct 28, 2026",
-        "className": "",
-        "id": 1,
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/b1_n4dpky.avif"
-      },
-      {
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299759/nexpetcare_uploads/qenw2yidohwtu3fi1xht.avif",
-        "className": "",
-        "date": "Fall 2026",
-        "title": "Preparing your home for a new Mini Doodle",
-        "id": 2
-      },
-      {
-        "title": "Meet the Moms: Maggie (Daddy's Girl)",
-        "id": 3,
-        "date": "May 13, 2026",
-        "className": "",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/b3_hs9zzk.avif"
-      }
-    ],
-    "section": {
-      "bg": "#f9f7f5",
-      "className": ""
-    },
-    "styling": {
-      "cardTitle": "#0c0a0d",
-      "cardDateBg": "#f9f7f5",
-      "cardBg": "#f9f7f5",
-      "className": "",
-      "cardDateText": "#4a423f"
-    },
-    "heading": {
-      "color": "#0c0a0d",
-      "className": "",
-      "text": "Litter Updates & News"
-    },
-    "description": {
-      "className": "",
-      "text": "Updates on our current litters and news from our home in Aldershot.",
-      "color": "#4a423f"
-    }
-  },
-  "footer": {
-    "section": {
-      "className": "",
-      "bg": "#ffffff"
-    },
-    "copyright": "Copyright © 2024 by Bev's Mini Doodles. All rights reserved.",
-    "logo": {
-      "alt": "Bev's Mini Doodles Logo",
-      "className": "",
-      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1794298239/nexpetcare_uploads/hrm98mgxw0yazhu1hsgl.avif"
-    },
-    "socials": {
-      "instagram": "https://www.instagram.com/bevsminidoodles",
-      "facebook": "https://www.facebook.com/bevs.mini.doodles01"
-    },
-    "info": {
-      "mapEmbedUrl": "",
-      "email": {
-        "label": "beverley@bevsminidoodles.com",
-        "href": "mailto:beverley@bevsminidoodles.com"
-      },
-      "phone": {
-        "label": "+1-437-225-7112",
-        "href": "tel:+14372257112"
-      },
-      "address": "Aldershot, Burlington, Ontario"
-    },
-    "styling": {
-      "iconBg": "#ffffff",
-      "iconText": "#000000",
-      "textColor": "#000000",
-      "mutedColor": "#000000"
-    }
-  },
-  "services": {
-    "items": [
-      {
-        "className": "",
-        "title": "1 Week of Food",
-        "priceLabel": "Included",
-        "ctaLabel": "Learn More",
-        "href": "#contact",
-        "iconKey": "bone",
-        "description": "Your puppy goes home with a full week of familiar food to ensure their tummy stays settled."
-      },
-      {
-        "title": "4 Weeks Pet Insurance",
-        "ctaLabel": "Learn More",
-        "iconKey": "shield",
-        "className": "",
-        "href": "#contact",
-        "priceLabel": "Included",
-        "description": "Peace of mind right from the start with 4 weeks of comprehensive pet insurance."
-      },
-      {
-        "description": "Our relationship doesn't end on go-home day. We are here to answer questions for life.",
-        "title": "Lifelong Breeder Support",
-        "className": "",
-        "priceLabel": "Included",
-        "href": "#contact",
-        "ctaLabel": "Learn More",
-        "iconKey": "heart"
-      },
-      {
-        "iconKey": "home",
-        "className": "",
-        "title": "Mom-Scented Blanket",
-        "description": "A comforting blanket that smells like mom and littermates to help them sleep soundly.",
-        "priceLabel": "Included",
-        "ctaLabel": "Learn More",
-        "href": "#contact"
-      }
-    ],
-    "cta": {
-      "className": "",
-      "bg": "#8a7859",
-      "href": "#apply",
-      "text": "#ffffff",
-      "label": "Apply Now"
-    },
-    "section": {
-      "bg": "#ffffff",
-      "className": ""
-    },
-    "description": {
-      "color": "#4a423f",
-      "className": "",
-      "text": "We want your new family member to transition smoothly into your home. Here is what comes with every Bev's Mini Doodle."
-    },
-    "styling": {
-      "className": "",
-      "iconColor": "#8a7859",
-      "cardBorder": "#d6cabc",
-      "priceColor": "#8a7859",
-      "cardBg": "#f9f7f5",
-      "titleColor": "#0c0a0d"
-    },
-    "heading": {
-      "text": "What comes with your puppy",
-      "color": "#0c0a0d",
-      "className": ""
-    }
-  },
-  "process": {
-    "description": {
-      "className": "",
-      "text": "At Bev’s Mini Doodles, our waitlist is designed to make the process simple, personal, and transparent from the very beginning.",
-      "color": "#4a423f"
-    },
-    "steps": [
-      {
-        "title": "Contact & Apply",
-        "titleColor": "#0c0a0d",
-        "description": "Reach out and tell us a little about yourself, your family, your lifestyle, and what you are hoping for in a puppy.",
-        "id": "01",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299019/nexpetcare_uploads/vviztkvj1hx12xbkvyhr.avif",
-        "className": "",
-        "descColor": "#4a423f"
-      },
-      {
-        "titleColor": "#0c0a0d",
-        "title": "Join Our Waitlist",
-        "descColor": "#4a423f",
-        "className": "",
-        "description": "Once we connect, secure your position for an upcoming litter with a $500 deposit. First deposit receives first pick.",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299023/nexpetcare_uploads/zhkjiwys6dgurnmpiobg.avif",
-        "id": "02"
-      },
-      {
-        "titleColor": "#0c0a0d",
-        "title": "Welcome Your Puppy",
-        "id": "03",
-        "description": "At go-home day, take home your perfect companion, complete with health checks, first vaccinations, and a mom-scented blanket.",
-        "className": "",
-        "descColor": "#4a423f",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299027/nexpetcare_uploads/ynk6ungqqf6nifptgcqp.avif"
-      }
-    ],
-    "section": {
-      "bg": "#f9f7f5",
-      "className": ""
-    },
-    "styling": {
-      "lineColor": "#8a7859",
-      "className": ""
-    },
-    "heading": {
-      "text": "How Our Puppy Waitlist Works",
-      "color": "#0c0a0d",
-      "className": ""
-    }
-  },
-  "about": {
-    "heading": {
-      "text": "All of our dogs are pets first",
-      "color": "#0c0a0d",
-      "className": ""
-    },
-    "featuresList": {
-      "featureIconColor": "#8a7859",
-      "featureColor": "#0c0a0d",
-      "features": [
-        "Ethical, family-based breeding program",
-        "Embark DNA & genetically tested parents",
-        "Hypoallergenic, low-shedding coats"
-      ],
-      "className": ""
-    },
-    "section": {
-      "bg": "#f9f7f5",
-      "className": ""
-    },
-    "description": {
-      "className": "",
-      "color": "#4a423f",
-      "text": "The idea to breed puppies began with a dream. We fell in love with Goldendoodles for their intelligence, cuteness, and hypoallergenic traits. Today, all of our parent dogs live their best lives right alongside us in our home."
-    },
-    "cta": {
-      "bg": "#8a7859",
-      "text": "#ffffff",
-      "href": "#moms",
-      "label": "Meet The Moms",
-      "className": ""
-    },
-    "image": {
-      "className": "",
-      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1794300732/nexpetcare_uploads/zbj1ka3h5tgolfdqk0va.avif"
-    }
-  },
-  "theme": {
-    "primaryColor": "#8a7859"
-  },
-  "reviews": {
-    "description": {
-      "text": "When you welcome one of our puppies into your home, you’re not just adopting a dog — you’re gaining a loyal friend and cherished family member.",
-      "color": "#4a423f",
-      "className": ""
-    },
-    "section": {
-      "className": "",
-      "bg": "#f9f7f5"
-    },
-    "columns": {
-      "col3": [
-        {
-          "type": "stat-image",
-          "heading": "1 Year",
-          "iconColor": "#ffffff",
-          "textColor": "#ffffff",
-          "image": "https://res.cloudinary.com/doscyny4j/image/upload/gos_q5rxld.avif",
-          "bg": "#0c0a0d",
-          "subtext": "Comprehensive Health Guarantee"
-        },
-        {
-          "type": "review",
-          "name": "Karen Lewis",
-          "avatar": "https://res.cloudinary.com/doscyny4j/image/upload/p3_sp2hha.avif",
-          "bg": "#ffffff",
-          "role": "Doodle Owner",
-          "textColor": "#4a423f",
-          "starColor": "#8a7859",
-          "text": "“Bella is more than just a dog to us, she is a big part of our family. We feel very blessed to have her in our lives. She is a constant companion and a source of joy.”",
-          "titleColor": "#0c0a0d"
-        }
-      ],
-      "col2": [
-        {
-          "bg": "#ffffff",
-          "titleColor": "#0c0a0d",
-          "text": "“My mom says she is the best dressed dog she has ever seen. Bella loves treats and belly rubs... We are truly blessed to have her.”",
-          "avatar": "https://res.cloudinary.com/doscyny4j/image/upload/p2_dx0rmx.avif",
-          "role": "Doodle Owner",
-          "name": "Karen Lewis",
-          "type": "review",
-          "starColor": "#8a7859",
-          "textColor": "#4a423f"
-        }
-      ],
-      "col1": [
-        {
-          "titleColor": "#0c0a0d",
-          "avatar": "https://res.cloudinary.com/doscyny4j/image/upload/p1_wroqky.avif",
-          "bg": "#ffffff",
-          "starColor": "#8a7859",
-          "textColor": "#4a423f",
-          "text": "“When I got Bella from Bev’s mini Doodles she was the most adorable thing I had ever seen. She was also quite the diva. My entire family fell in love with her.”",
-          "name": "Karen Lewis",
-          "type": "review",
-          "role": "Doodle Owner"
-        },
-        {
-          "subtext": "Embark Health Tested",
-          "scale": "%",
-          "scoreColor": "#0c0a0d",
-          "starColor": "#0c0a0d",
-          "textColor": "#0c0a0d",
-          "bg": "#d6cabc",
-          "score": "100",
-          "type": "stat-numeric"
-        }
-      ]
-    },
-    "heading": {
-      "className": "",
-      "color": "#0c0a0d",
-      "text": "Loved by our families"
-    }
-  },
-  "navbar": {
-    "styling": {
-      "linkColor": "#4a423f",
-      "linkHoverColor": "#0c0a0d"
-    },
-    "cta": {
-      "href": "#apply",
-      "text": "#ffffff",
-      "label": "Apply Now",
-      "className": "",
-      "bg": "#8a7859"
-    },
-    "section": {
-      "bg": "#ffffff",
-      "className": ""
-    },
-    "links": [
-      {
-        "className": "",
-        "href": "/",
-        "label": "Home",
-        "icon": "Home"
-      },
-      {
-        "icon": "about",
-        "label": "About Us",
-        "className": "",
-        "href": "/about"
-      },
-      {
-        "icon": "Dog",
-        "className": "",
-        "label": "Services",
-        "href": "/services"
-      },
-      {
-        "className": "",
-        "href": "/contact",
-        "label": "Contact",
-        "icon": "MessageSquare"
-      }
-    ],
-    "logo": {
-      "alt": "Bev's Mini Doodles Logo",
-      "className": "",
-      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1794298231/nexpetcare_uploads/kjejivjvnzpduzragyho.avif"
-    }
-  },
-  "hero": {
-    "socialProof": {
-      "stars": 5,
-      "starColor": "#ffea00",
-      "textColor": "#0c0a0d",
-      "className": "",
-      "text": "Raised with Love. Matched with Care."
-    },
-    "section": {
-      "bg": "#d6cabc",
-      "className": "items-start pt-10 sm:pt-0"
-    },
-    "cta": {
-      "label": "Apply to our Waitlist",
-      "className": "",
-      "href": "#apply",
-      "text": "#ffffff",
-      "bg": "#8a7859"
-    },
-    "image": {
-      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1794298131/nexpetcare_uploads/ruyaxegaa0s09tvme1h2.avif",
-      "className": ""
-    },
-    "heading": {
-      "text": "From one loving home to another",
-      "color": "#0c0a0d",
-      "className": ""
-    },
-    "description": {
-      "className": "",
-      "color": "#0c0a0d",
-      "text": "We are a small family-based breeding program in Aldershot, Ontario, dedicated to raising happy, healthy, and DNA-tested Micro & Mini Goldendoodles."
-    }
-  },
   "imageSlider": {
-    "heading": {
-      "text": "Photo & Video Gallery",
-      "color": "#0c0a0d",
-      "className": ""
-    },
-    "section": {
-      "bg": "#f9f7f5",
-      "className": ""
-    },
-    "items": [
-      {
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299101/nexpetcare_uploads/p2jrhxhxgapebu5n9aeb.avif",
-        "className": "",
-        "alt": "Happy Doodle 1"
-      },
-      {
-        "alt": "Happy Doodle 2",
-        "className": "",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299105/nexpetcare_uploads/badakkh549sfrv4ykyjy.avif"
-      },
-      {
-        "className": "",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299140/nexpetcare_uploads/mvhcrluxuyfm5b3pt98v.avif",
-        "alt": "Happy Doodle 3"
-      },
-      {
-        "className": "",
-        "alt": "Happy Doodle 4",
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299146/nexpetcare_uploads/foyjgnckrldfe6qayfpz.avif"
-      },
-      {
-        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1794299166/nexpetcare_uploads/vtukse0sjyi4po3htik5.avif",
-        "className": "",
-        "alt": "Happy Doodle 5"
-      }
-    ],
-    "description": {
-      "className": "",
-      "color": "#4a423f",
-      "text": "Take a look at some of the beautiful Micro and Mini Goldendoodles from our previous litters."
-    }
-  },
-  "comparison": {
-    "vsBadge": {
-      "className": "",
-      "bg": "#8a7859",
-      "text": "#ffffff"
-    },
-    "rightColumn": {
-      "className": "",
-      "iconColor": "#ffffff",
-      "textColor": "#ffffff",
-      "offers": [
-        "Raised right inside our loving home",
-        "Strictly quality over quantity",
-        "Embark DNA & genetically health tested",
-        "Daily handling & early socialization",
-        "Parents live their best lives alongside us",
-        "1-Year health guarantee included"
-      ],
-      "bg": "#8a7859"
-    },
-    "section": {
-      "className": "",
-      "bg": "#ffffff"
-    },
-    "leftColumn": {
-      "iconColor": "#4a423f",
-      "textColor": "#4a423f",
-      "offers": [
-        "Kennel-raised environments",
-        "Quantity over quality",
-        "Untested genetic backgrounds",
-        "No early socialization",
-        "Unknown parental temperaments",
-        "No health guarantees"
-      ],
-      "bg": "#f9f7f5",
-      "className": ""
-    },
-    "description": {
-      "text": "Every puppy is raised with love, care, and purpose. We prioritize excellent temperament, strong genetics, and overall health to ensure every puppy thrives.",
-      "className": "",
-      "color": "#4a423f"
-    },
-    "heading": {
-      "color": "#0c0a0d",
-      "className": "",
-      "text": "Why choose Bev’s Mini Doodles"
-    }
-  },
-  "ctaSection": {
-    "cta": {
-      "bg": "#8a7859",
-      "href": "#apply",
-      "text": "#ffffff",
-      "label": "Join Waitlist",
-      "className": ""
-    },
-    "image": {
-      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1794306723/nexpetcare_uploads/oyrfjxkfearc6iwxrtoz.avif",
-      "className": ""
-    },
-    "description": {
-      "text": "We would love to learn more about you and help you find the perfect addition to your family.",
-      "className": "",
-      "color": "#4a423f"
-    },
     "section": {
       "bg": "#ffffff",
       "className": ""
     },
-    "heading": {
-      "text": "Ready to join the Bev’s Mini Doodles family?",
-      "className": "",
-      "color": "#0c0a0d"
-    }
-  },
-  "faq": {
     "description": {
-      "text": "Common questions about our Goldendoodle program, waitlist, and puppies.",
-      "color": "#4a423f",
+      "text": "Check out many of the pups and kitties who visited our boutique.",
+      "color": "#625b5b",
       "className": ""
     },
     "heading": {
-      "text": "Frequently Asked Questions",
+      "color": "#1e0c05",
       "className": "",
-      "color": "#0c0a0d"
-    },
-    "styling": {
-      "dividerColor": "#d6cabc",
-      "iconColor": "#8a7859",
-      "className": "",
-      "answerColor": "#4a423f",
-      "questionColor": "#0c0a0d"
-    },
-    "section": {
-      "className": "",
-      "bg": "#f9f7f5"
+      "text": "Happy Client Smiles"
     },
     "items": [
       {
-        "question": "How big will my Goldendoodle get?",
-        "answer": "All of our puppies are Micro & Miniature Goldendoodles and should be 10-25 lbs when fully grown.",
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180115/nexpetcare_uploads/dbantt0c1yv9x0er5vwg.avif",
+        "className": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180125/nexpetcare_uploads/n5qpxdyun44fcrvwxddv.avif",
+        "alt": "New Image",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180159/nexpetcare_uploads/fbwyhfisugoefz5dzkwa.avif",
         "className": ""
       },
       {
         "className": "",
-        "question": "Are your parent dogs health tested?",
-        "answer": "Yes, absolutely. All of our parent dogs, including Maggie and Casi, are Embark DNA and genetically health tested to ensure the best possible start for each puppy."
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180169/nexpetcare_uploads/ii39xzszn7jwm3owqwfo.avif",
+        "alt": "New Image"
       },
       {
-        "question": "How much are your puppies and what is the deposit?",
-        "answer": "Our puppies are generally around $3,500. There is a $500 non-refundable deposit which secures your place on the waitlist and is applied towards the final purchase price.",
+        "className": "",
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180173/nexpetcare_uploads/ulhudkvjuemf9t62tc8i.avif"
+      },
+      {
+        "alt": "New Image",
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180277/nexpetcare_uploads/jcdovlwyqd82qx4r4mko.avif"
+      },
+      {
+        "className": "",
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180282/nexpetcare_uploads/tdyp7pusv9pkyz3xqjag.avif"
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180288/nexpetcare_uploads/qrfrijymzajwy5trzhnh.avif",
+        "alt": "New Image",
+        "className": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180294/nexpetcare_uploads/ddcr1oaji6ikdzolwb3z.avif",
+        "alt": "New Image",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180738/nexpetcare_uploads/b4zgjoyxnglfoda0vz35.avif"
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180743/nexpetcare_uploads/fgwhmfdm8tufrx4lgszc.avif",
+        "className": ""
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180747/nexpetcare_uploads/yarhdmjwvkkd5sui0ahz.avif",
+        "alt": "New Image"
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180781/nexpetcare_uploads/qh45rzcvqlkudnlkoaew.avif",
+        "className": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180786/nexpetcare_uploads/hje06onhzj4dteao6gbg.avif",
+        "alt": "New Image",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180802/nexpetcare_uploads/q2d6igc57ixf2oy3uwad.avif",
+        "className": ""
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180882/nexpetcare_uploads/c05zc1dq31yjz7grasre.avif",
+        "alt": "New Image"
+      },
+      {
+        "className": "",
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180816/nexpetcare_uploads/xn9zfw4gcmu4f97ebhk6.avif"
+      },
+      {
+        "className": "",
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180821/nexpetcare_uploads/viuwu0tomavrzjabyhdh.avif"
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180826/nexpetcare_uploads/xm3bpj5wzrdozl7pjzjp.avif",
+        "className": "",
+        "alt": "New Image"
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180830/nexpetcare_uploads/mcukxrv14geab3wgant4.avif",
+        "alt": "New Image"
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180840/nexpetcare_uploads/khw3ywg8wosazh20qqho.avif",
+        "className": "",
+        "alt": "New Image"
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180845/nexpetcare_uploads/govjjb79aca2hmspnkwx.avif",
+        "className": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180850/nexpetcare_uploads/xnln1ip8gt5pwnr8isns.avif",
+        "className": "",
+        "alt": "New Image"
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180855/nexpetcare_uploads/xxrgorm56j1iwdhr5npa.avif",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180864/nexpetcare_uploads/rlfac7pleuqhoossllsp.avif"
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180892/nexpetcare_uploads/ehx13jeb2eimdeafvxjm.avif",
+        "alt": "New Image",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180898/nexpetcare_uploads/hobzq7yhmhznhezapu5t.avif",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180907/nexpetcare_uploads/xj3aoxzi0qusvq2vlef6.avif",
+        "className": ""
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180912/nexpetcare_uploads/wtevccguboq5cpf0iuor.avif",
+        "alt": "New Image",
+        "className": ""
+      },
+      {
+        "alt": "New Image",
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180917/nexpetcare_uploads/mpjwodnknqwin6rkl0jz.avif"
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180928/nexpetcare_uploads/qjesb5rzba2evxbt0wue.avif",
+        "alt": "New Image"
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180932/nexpetcare_uploads/khalfn7cnctw0kbdsvqg.avif",
+        "alt": "New Image"
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180937/nexpetcare_uploads/fz0gwomzzfo4639ezxmw.avif",
+        "alt": "New Image"
+      },
+      {
+        "alt": "New Image",
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180950/nexpetcare_uploads/i1nrulseo5j3pm9svzy5.avif"
+      },
+      {
+        "alt": "New Image",
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180955/nexpetcare_uploads/fwcheootdtyxfg6dbfb0.avif"
+      },
+      {
+        "alt": "New Image",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1788180964/nexpetcare_uploads/zo1wji9yjbs5wsfvtkqu.avif",
         "className": ""
       }
     ]
   },
-  "gallery": {
+  "reviews": {
+    "heading": {
+      "color": "#1e0c05",
+      "text": "The reviews say it all",
+      "className": ""
+    },
+    "descColor": "#625b5b",
+    "columns": {
+      "col2": [
+        {
+          "type": "review",
+          "avatar": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785332810/ua620jjmp3ea9mepcbzw.png",
+          "starColor": "#ffffff",
+          "className": "",
+          "bg": "#994500",
+          "name": "Rich Robichaud",
+          "text": "I have a 6 year old Labradoodle... This experience was night and day compared to before. So much easier on my dog, and a huge relief for me as well. I can’t recommend Dog & Cat Teeth Cleaning Boutique enough!",
+          "role": "Dog Owner",
+          "titleColor": "#ffffff",
+          "textColor": "#ffffff"
+        }
+      ],
+      "col3": [
+        {
+          "iconColor": "#ffffff",
+          "subtext": "Clean Smiles Delivered Daily",
+          "textColor": "#ffffff",
+          "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1790336307/nexpetcare_uploads/tieepmgcjgz088yigzrt.avif",
+          "heading": "1000+",
+          "type": "stat-image",
+          "bg": "#1e0c05",
+          "className": ""
+        },
+        {
+          "type": "review",
+          "titleColor": "#994500",
+          "bg": "#ffffff",
+          "text": "I had a great experience with Doggie Teeth Cleaning Boutique!! It was my cat’s first teeth cleaning and the staff took such good care of her. It took about 2 hours and her teeth are shining now!",
+          "name": "Sarah Seguin",
+          "textColor": "#30652c",
+          "starColor": "#994500",
+          "className": "",
+          "role": "Cat Owner",
+          "avatar": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785332919/mklhtji2lbbeljn7iube.png"
+        }
+      ],
+      "col1": [
+        {
+          "type": "review",
+          "starColor": "#994500",
+          "avatar": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785332547/aevkhl2wmo66bintywoj.png",
+          "className": "",
+          "text": "I can’t say enough wonderful things about Helen and Amy. From the very beginning, Helen went above and beyond... When we arrived, Amy was just as incredible. She treated my elderly dog with such genuine love, patience, and kindness.",
+          "name": "Mojan Sanandaji",
+          "bg": "#ffffff",
+          "textColor": "#30652c",
+          "titleColor": "#994500",
+          "role": "Dog Owner"
+        },
+        {
+          "scoreColor": "#ffffff",
+          "textColor": "#ffffff",
+          "scale": "/5",
+          "subtext": "5-Star Reviews: 1000+",
+          "bg": "#994500",
+          "score": "5.0",
+          "className": "",
+          "type": "stat-numeric",
+          "starColor": "#ffffff"
+        }
+      ]
+    },
+    "bg": "#ffffff",
+    "headingColor": "#1e0c05",
+    "section": {
+      "bg": "#ffffff",
+      "className": ""
+    },
+    "description": {
+      "text": "Our rating truly speaks for itself — but the words behind it speak even louder and clearer, expressing our commitment.",
+      "color": "#625b5b",
+      "className": ""
+    }
+  },
+  "hero": {
+    "description": {
+      "text": "We take dogs and cats of all ages, sizes and temperaments... even the SASSY ones! We respect your pet's comfort level, ensuring a calm, unhurried experience.<style>@media (max-width:767px){#home{height:100svh}#home>div{align-self:stretch;display:flex;flex-direction:column}#home>div>div{flex:1;padding-bottom:24px}#home>div>div>div:nth-child(2){margin-top:auto}}</style>",
+      "color": "#1e0c05",
+      "className": ""
+    },
+    "image": {
+      "className": "",
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789147081/nexpetcare_uploads/m7jt59wkb2vovqaljpft.avif"
+    },
+    "section": {
+      "className": "pt-16 md:pt-10 items-start pt-10 sm:pt-0 w-full lg:min-h-[115vh] min-h-[125vh]",
+      "bg": "#fffaf8"
+    },
+    "headingColor": "#1e0c05",
+    "socialProof": {
+      "starColor": "#ffd500",
+      "className": "",
+      "stars": 5,
+      "href": "https://www.google.com/search?q=The+Dog+%26+Cat+Teeth+Cleaning+Boutique+Burlington#lrd=0x882c9d2e4ba51f55:0xbd60a117790075ab,3",
+      "text": "Over 1000 Clean Smiles Delivered",
+      "textColor": "#1e0c05"
+    },
+    "ctaSecondary": {
+      "text": "#ffffff",
+      "className": "",
+      "borderColor": "#a35c38",
+      "bg": "#68844d",
+      "href": "#contact",
+      "label": "Questions?"
+    },
+    "bg": "#fffaf8",
+    "heading": {
+      "text": "Natural, Effective Teeth Cleaning for Pets",
+      "color": "#000000",
+      "className": ""
+    },
+    "cta": {
+      "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services",
+      "bg": "#a35c38",
+      "text": "#ffffff",
+      "label": "Book Online",
+      "className": ""
+    },
+    "secondaryCta": {
+      "label": "Request via Form",
+      "className": "bg-[#994500]",
+      "borderColor": "#994500",
+      "href": "#contact",
+      "bg": "transparent",
+      "text": "#30652c"
+    },
+    "descColor": "#1e0c05",
+    "mobileImage": {
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1792000937/nexpetcare_uploads/gcq0d6c9d4abch6rkxvs.avif"
+    }
+  },
+  "process": {
     "section": {
       "className": "",
       "bg": "#ffffff"
     },
-    "items": [
-      {
-        "before": "https://res.cloudinary.com/doscyny4j/image/upload/v1794301317/nexpetcare_uploads/komt8svec8pmdxydrw4u.avif",
-        "id": 1,
-        "alt": "Maggie - From Puppy to Adult",
-        "className": "",
-        "after": "https://res.cloudinary.com/doscyny4j/image/upload/v1794301338/nexpetcare_uploads/b2rdat8h6xzkc12jynch.avif"
-      },
-      {
-        "id": 2,
-        "className": "",
-        "after": "https://res.cloudinary.com/doscyny4j/image/upload/v1794301331/nexpetcare_uploads/s2k0qlzofrhrtf3jqqjv.avif",
-        "before": "https://res.cloudinary.com/doscyny4j/image/upload/v1794301329/nexpetcare_uploads/b1mphzdiwhup4vmpbg0u.avif",
-        "alt": "Casi - From Puppy to Adult"
-      },
-      {
-        "id": 3,
-        "after": "https://res.cloudinary.com/doscyny4j/image/upload/v1794301349/nexpetcare_uploads/etbce4asce18wqwcrvfx.avif",
-        "className": "",
-        "alt": "Watch our puppies grow!",
-        "before": "https://res.cloudinary.com/doscyny4j/image/upload/v1794301351/nexpetcare_uploads/pv6euyczvomdsfcjjkxm.avif"
-      }
-    ],
-    "styling": {
-      "cardBg": "#f9f7f5",
-      "badgeBg": "#d6cabc",
-      "arrowColor": "#8a7859",
-      "titleColor": "#0c0a0d",
-      "className": "",
-      "badgeText": "#0c0a0d"
-    },
+    "lineColor": "#30652c",
     "heading": {
-      "text": "From `Newborn` to `Go-Home` Day",
-      "color": "#0c0a0d",
+      "color": "#1e0c05",
+      "text": "We make it simple",
       "className": ""
     },
     "description": {
-      "text": "Drag the slider to see how fast our puppies grow! See the transformation from tiny newborns to fluffy 8-week-old companions ready for their forever homes.",
       "className": "",
-      "color": "#4a423f"
-    }
+      "text": "At our boutique, we value your time and respect your pet's comfort level. Our process ensures a calm, unhurried experience.",
+      "color": "#625b5b"
+    },
+    "headingColor": "#1e0c05",
+    "styling": {
+      "lineColor": "#994500",
+      "className": ""
+    },
+    "descColor": "#625b5b",
+    "bg": "#ffffff",
+    "steps": [
+      {
+        "description": "Pick the service you want & book a convenient time that suits you—online anytime, day or night.",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1789049289/nexpetcare_uploads/eqggbnnzaixq8gxlhear.avif",
+        "id": "01",
+        "className": "",
+        "titleColor": "#000000",
+        "title": "Book your appointment",
+        "descColor": "#625b5b"
+      },
+      {
+        "titleColor": "#000000",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1789049292/nexpetcare_uploads/tvvclcrarkxcc4zfy1e8.avif",
+        "description": "Simply bring your pet to our Burlington location at your scheduled appointment time and meet our friendly, caring team.",
+        "descColor": "#625b5b",
+        "className": "",
+        "title": "Bring Your Pet to Us",
+        "id": "02"
+      },
+      {
+        "description": "Pick up your pet, review their detailed health report card together, and enjoy the lasting results of our natural care!",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/v1789049295/nexpetcare_uploads/dndtsvpxjphtw733ib4s.avif",
+        "id": "03",
+        "descColor": "#625b5b",
+        "titleColor": "#000000",
+        "className": "",
+        "title": "Pick up a fresh smile"
+      }
+    ]
   },
-  "statsBanner": {
+  "sterilization": {
+    "footer": {
+      "color": "#4a2b18",
+      "pawColor": "#68844d",
+      "tagline": "Clean tools. Clean space. Happier pets."
+    },
+    "image": {
+      "className": "rounded-2xl shadow-xl w-full object-cover",
+      "alt": "Sterilization Machine",
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789233742/nexpetcare_uploads/wp3u2drl4zzgqnmsd0lk.avif"
+    },
     "section": {
-      "className": "",
-      "bg": "#0c0a0d"
-    },
-    "rating": {
-      "className": "",
-      "starColor": "#ffffff",
-      "stars": 5,
-      "label": "Comprehensive Health Guarantee",
-      "labelColor": "#ffffff",
-      "score": "1",
-      "max": " YR",
-      "scoreColor": "#ffffff"
-    },
-    "experience": {
-      "iconColor": "#ffffff",
-      "className": "",
-      "title": "Embark Health Tested",
-      "titleColor": "#ffffff",
-      "subtitle": "Genetically Sound Parents",
-      "subColor": "#ffffff"
-    },
-    "heading": {
-      "color": "#ffffff",
-      "className": "",
-      "text": "We strive for excellent temperament, healthy puppies, and genetic soundness."
-    }
-  },
-  "contactSection": {
-    "heading": {
-      "color": "#0c0a0d",
-      "className": "",
-      "text": "Apply to our Waitlist"
+      "bg": "#fffff",
+      "className": ""
     },
     "description": {
+      "color": "#333333",
+      "className": "text-lg leading-relaxed",
+      "text": "Your pet’s comfort, health and safety are always our priority. Every instrument is thoroughly cleaned and fully sterilized after each use, ensuring it is fresh, clean and ready for your pet’s next visit.\n\nWe take cleanliness seriously, from our instruments to our dedicated cleaning space. Our sterilization process helps eliminate bacteria and ensures the highest level of cleanliness between every pet, so you can feel confident knowing your dog or cat is cared for in a safe and welcoming environment."
+    },
+    "heading": {
+      "scriptText": "Every Time",
+      "scriptColor": "#68844d",
+      "className": "text-4xl md:text-5xl font-bold mb-6",
+      "color": "#4a2b18",
+      "text": "Clean & Sterilized"
+    }
+  },
+  "founder": {
+    "subheading": {
       "className": "",
-      "text": "Tell us about yourself, your home environment, and your puppy preferences to join our waitlist.",
-      "color": "#4a423f"
+      "text": "Owner",
+      "color": "#994500"
+    },
+    "imageGrid": {
+      "className": ""
     },
     "section": {
       "bg": "#ffffff",
       "className": ""
     },
-    "button": {
+    "heading": {
+      "color": "#1e0c05",
       "className": "",
-      "bg": "#8a7859",
-      "text": "#ffffff",
-      "label": "Submit Application"
+      "text": "Meet Helen"
+    },
+    "members": [
+      {
+        "subheading": {
+          "text": "Pet Teeth Cleaning Professional",
+          "className": "",
+          "color": "#994500"
+        },
+        "heading": {
+          "text": "Meet Amy",
+          "className": "",
+          "color": "#1e0c05"
+        },
+        "description": {
+          "color": "#625b5b",
+          "className": "",
+          "text": "Amy has been a dedicated part of The Dog & Cat Teeth Cleaning Boutique for over 3 years. Known by our pet families for her gentle touch, patience, and calm presence—especially with senior and nervous pets—she takes the time to make sure every dog and cat feels safe and unhurried from start to finish."
+        },
+        "signature": {
+          "text": "Amy",
+          "className": "",
+          "color": "#1e0c05"
+        },
+        "images": [
+          {
+            "alt": "Amy at The Dog & Cat Teeth Cleaning Boutique",
+            "src": "https://res.cloudinary.com/doscyny4j/image/upload/c_limit,w_400,f_auto,q_auto/v1796103805/nexpetcare_uploads/ehzpbc9bopymo4wcfwuq.avif",
+            "className": ""
+          }
+        ]
+      }
+    ],
+    "images": [
+      {
+        "className": "",
+        "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789047724/nexpetcare_uploads/hamnqeqi66bv8vrxs69w.avif",
+        "alt": "Helen with a dog"
+      },
+      {
+        "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789047729/nexpetcare_uploads/nxz9ptax5jhsvwko7xmk.avif",
+        "alt": "Happy Cat",
+        "className": ""
+      },
+      {
+        "className": "",
+        "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789047732/nexpetcare_uploads/qj0xmpghrvdcjflburgc.avif",
+        "alt": "Happy Dog"
+      },
+      {
+        "alt": "Helen at the boutique",
+        "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789047727/nexpetcare_uploads/s99r1hxrjvvuawiqvgo0.avif",
+        "className": ""
+      }
+    ],
+    "signature": {
+      "className": "",
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789057620/nexpetcare_uploads/xm22adycekoazyomblck.avif",
+      "color": "#1e0c05",
+      "text": "Helen"
+    },
+    "description": {
+      "color": "#625b5b",
+      "className": "",
+      "text": "I started The Dog & Cat Teeth Cleaning Boutique with a simple goal: to create a calm, comfortable experience for pets and their families. We believe in patience, gentle handling, and individualized care, treating every pet with the kindness and attention they deserve.\n\nEvery animal is unique, and I've spent years learning how to read their body language to ensure they feel safe, secure, and completely unhurried. When you walk through our doors, you aren't just getting a service—you are getting a dedicated partner in your pet's health and happiness."
     }
+  },
+  "theme": {
+    "primaryColor": "#752500"
+  },
+  "faq": {
+    "section": {
+      "bg": "#faf3ec",
+      "className": ""
+    },
+    "description": {
+      "color": "#625b5b",
+      "className": "",
+      "text": "Everything you need to know about our natural teeth cleaning process."
+    },
+    "heading": {
+      "text": "Frequently Asked Questions",
+      "color": "#1e0c05",
+      "className": ""
+    },
+    "items": [
+      {
+        "className": "",
+        "question": "Is All Natural teeth cleaning a replacement for care provided by my veterinarian?",
+        "answer": "No. Our ALL NATURAL teeth cleaning service is designed to complement your pet’s regular care, not replace it. We focus specifically on gently removing visible tartar and plaque buildup."
+      },
+      {
+        "answer": "Your pet’s safety and our safety are both very important to us. We carefully observe your pet’s body language. If we feel that continuing would not be comfortable or appropriate for your pet, we will stop the cleaning.",
+        "className": "",
+        "question": "What happens if my pet tries to bite during their appointment?"
+      },
+      {
+        "answer": "Yes. For pets who benefit from more frequent maintenance cleans, we offer a lower rate for visits scheduled less than six months apart.",
+        "className": "",
+        "question": "Is there a lower price for more frequent maintenance visits?"
+      },
+      {
+        "className": "",
+        "answer": "No. Our pricing is based on the type and frequency of the visit, not the size of your pet. A tiny dog can be just as wiggly as a large dog!",
+        "question": "Does the size of my pet affect the price?"
+      },
+      {
+        "question": "Do I pay before or after the cleaning?",
+        "className": "",
+        "answer": "Payment is made after your pet’s cleaning is complete. We also offer our No-Charge Guarantee — if we are unable to clean your pet’s teeth, there is no charge for the visit."
+      },
+      {
+        "answer": "We generally prefer to work with your pet one-on-one. Many pets settle more easily without the distraction of their owner nearby. However, if having you nearby would help, we will contact you.",
+        "question": "Can I stay with my pet during the cleaning?",
+        "className": ""
+      },
+      {
+        "answer": "We have experience working with nervous pets, seniors and rescue animals. We take things slowly, introduce our tools gradually, and allow them time to settle in. There is never a need to rush.",
+        "className": "",
+        "question": "How do you work with nervous or anxious pets?"
+      }
+    ],
+    "styling": {
+      "dividerColor": "#ece5de",
+      "iconColor": "#994500",
+      "answerColor": "#625b5b",
+      "questionColor": "#1e0c05",
+      "className": ""
+    }
+  },
+  "services": {
+    "headingColor": "#ffffff",
+    "guaranteeBadge": {
+      "alt": "No Charge Guarantee",
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789232612/nexpetcare_uploads/lgicqmf3vpdixdu96ipo.avif"
+    },
+    "cta": {
+      "className": "",
+      "text": "#ffffff",
+      "href": "#contact",
+      "bg": "#994500",
+      "label": "Book An Appointment"
+    },
+    "cardBg": "#ffffff",
+    "heading": {
+      "color": "#1e0c05",
+      "text": "Services We Provide",
+      "className": ""
+    },
+    "titleColor": "#050505",
+    "iconColor": "#000000",
+    "description": {
+      "className": "",
+      "color": "#625b5b",
+      "text": "Our family team treats pets with care, with gentle options designed to maintain a clean, healthy-looking smile."
+    },
+    "section": {
+      "bg": "#ffffff",
+      "className": ""
+    },
+    "bg": "#30652c",
+    "styling": {
+      "titleColor": "#050505",
+      "className": "shadow-sm hover:shadow-md border-transparent rounded-[24px]",
+      "priceColor": "#000000",
+      "cardBg": "#faf3ec",
+      "iconColor": "#994500",
+      "cardBorder": "transparent"
+    },
+    "items": [
+      {
+        "priceLabel": "Dogs $219 / Cats $195",
+        "description": "Includes: Full Mouth Check, Tartar & Plaque Removal, Before and After Photos (ready before you pay), Coconut Oil Paw Treatment, and a Teeth Cleaning Summary and Report Card.\n\nUp to 90 Min.",
+        "ctaLabel": "Book Now",
+        "title": "Full Service Teeth Clean",
+        "iconKey": "sparkles",
+        "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services",
+        "className": ""
+      },
+      {
+        "description": "Includes: Full Mouth Check, Tartar & Plaque Removal, Before and After Photos (ready before you pay), and a Teeth Cleaning Summary.\n  \nApproximately 1 Hr.",
+        "priceLabel": "$125 (includes tax)",
+        "iconKey": "sparkles",
+        "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services",
+        "ctaLabel": "Book Now",
+        "className": "",
+        "title": "Maintenance Clean"
+      },
+      {
+        "description": "For puppies under a year old. Includes a gentle, full teeth cleaning, a thorough look at your puppy’s mouth, and a friendly conversation about their teeth and what to expect as they grow. Starting early helps your puppy become comfortable.",
+        "iconKey": "sparkles",
+        "ctaLabel": "Book Now",
+        "className": "",
+        "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services",
+        "priceLabel": "$25 and up",
+        "title": "Puppy Visit"
+      },
+      {
+        "iconKey": "sparkles",
+        "title": "In-Home Visits",
+        "description": "Perfect for senior pets, anxious travelers, or if you don't drive. We bring our full, calm, natural teeth cleaning service directly to your living room. (Highly requested in the Niagara region!)",
+        "ctaLabel": "Book Now",
+        "priceLabel": "Contact for Details",
+        "className": "",
+        "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services"
+      },
+      {
+        "ctaLabel": "Book Now",
+        "iconKey": "pet",
+        "href": "",
+        "title": "Teeth & Gum Consultation",
+        "description": "Not sure if your dog or cat is a good candidate for our All Natural Teeth Cleaning?  Book a 15 minute consultation with us before scheduling your appointment.",
+        "priceLabel": "$20 ",
+        "className": ""
+      },
+      {
+        "href": "",
+        "priceLabel": "$10",
+        "className": "",
+        "title": "Ear Cleaning",
+        "ctaLabel": "Book Now",
+        "iconKey": "pet",
+        "description": "Gentle Ear Cleaning to help remove visible wax and everyday build-up from your pet's ears, leaving them feeling fresh and clean.  A simple-add on to your pet's teeth cleaning appt. or you may come in just for the ear clean!\n"
+      },
+      {
+        "ctaLabel": "Book Now",
+        "description": "A quick, stress-free nail trim added to your pet's teeth cleaning appointment.",
+        "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services",
+        "className": "",
+        "priceLabel": "$15 ",
+        "title": "Nail Trimming",
+        "iconKey": "sparkles"
+      }
+    ],
+    "cardBorder": "#000000",
+    "descColor": "#9e9e9e",
+    "priceColor": "#000000"
+  },
+  "footer": {
+    "iconText": "#ffffff",
+    "logo": {
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1788956527/nexpetcare_uploads/hc2j3afyyad3f0p30cem.avif",
+      "alt": "Teeth Cleaning Boutique Logo",
+      "className": ""
+    },
+    "section": {
+      "bg": "#fdfdfd",
+      "className": ""
+    },
+    "disclaimer": "The Dog & Cat Teeth Cleaning Boutique is not a veterinary practice, and our services do not replace veterinary care. We do not prescribe medications or prescriptions, perform tooth extractions, or provide veterinary treatment. If your pet requires any of these services, or if you have concerns about your pet’s health or teeth that require veterinary care, please consult your veterinarian.",
+    "styling": {
+      "iconBg": "#994500",
+      "iconText": "#ffffff",
+      "textColor": "#1e0c05",
+      "mutedColor": "#625b5b"
+    },
+    "socials": {
+      "instagram": "https://www.instagram.com/thedogteethcleaningboutique/",
+      "facebook": "#"
+    },
+    "info": {
+      "phone": {
+        "label": "905-634-4624",
+        "href": "tel:+19056344624"
+      },
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2902.6958517458174!2d-79.833789!3d43.320626000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882c9d0491159fc9%3A0xe9cffc349729f5bb!2sCall%20of%20the%20Wild%20-%20Raw%20%26%20Natural%20Pet%20Food!5e0!3m2!1sen!2sin!4v1788448624147!5m2!1sen!2sin",
+      "storefrontImage": {
+        "className": "",
+        "src": ""
+      },
+      "heading": "LOCATIONS",
+      "email": {
+        "label": "doggieteethcleaning@gmail.com",
+        "href": "mailto:doggieteethcleaning@gmail.com"
+      },
+      "address": "Burlington\n570 Plains Road East, Burlington, ONT\n\n\nStoney Creek\n1282 Hwy 8, Stoney Creek, ONT"
+    },
+    "seoText": {
+      "title": "Mobile Dog & Cat Teeth Cleaning in Niagara Region",
+      "description": "The Dog & Cat Teeth Cleaning Boutique provides convenient, in-home dog and cat teeth cleaning throughout the Niagara Region. We proudly serve pet families in Niagara Falls, St. Catharines, Welland, Fort Erie, Port Colborne, Niagara-on-the-Lake, Grimsby, Lincoln, Pelham, Wainfleet, and West Lincoln, bringing our gentle, all-natural service right to your home."
+    },
+    "bg": "#fdfdfd",
+    "textColor": "#1e0c05",
+    "copyright": "Copyright © 2026 The Dog & Cat Teeth Cleaning Boutique. All rights reserved.",
+    "mutedColor": "#625b5b",
+    "iconBg": "#347135"
+  },
+  "contactSection": {
+    "heading": {
+      "color": "#1e0c05",
+      "text": "Get in Touch",
+      "className": ""
+    },
+    "button": {
+      "bg": "#994500",
+      "label": "Send Message",
+      "text": "#ffffff",
+      "className": ""
+    },
+    "description": {
+      "className": "",
+      "color": "#625b5b",
+      "text": "Have questions? Send us a message and we'll reply directly to your email."
+    },
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
+    }
+  },
+  "navbar": {
+    "linkHoverColor": "#000000",
+    "cta": {
+      "label": "Book Online",
+      "href": "https://book.squareup.com/appointments/fg2nrjc0q38yap/location/LJBMGZQAQ6J5B/services",
+      "bg": "#994500",
+      "className": "",
+      "text": "#ffffff"
+    },
+    "links": [
+      {
+        "href": "/",
+        "className": "",
+        "icon": "Home",
+        "label": "Home"
+      },
+      {
+        "href": "/about",
+        "label": "About",
+        "className": "",
+        "icon": "Image"
+      },
+      {
+        "href": "/services",
+        "icon": "Briefcase",
+        "label": "Services",
+        "className": ""
+      },
+      {
+        "href": "/contact",
+        "label": "Contact",
+        "className": "",
+        "icon": "Dog"
+      }
+    ],
+    "styling": {
+      "linkColor": "#3b3b3b",
+      "linkHoverColor": "#000000"
+    },
+    "linkColor": "#3b3b3b",
+    "bg": "#ffffff",
+    "logo": {
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1788956519/nexpetcare_uploads/gui1zamlebnlruakkqmw.avif",
+      "className": "",
+      "alt": "Teeth Cleaning Boutique Logo",
+      "status": "approved"
+    },
+    "section": {
+      "bg": "#ffffff",
+      "className": ""
+    }
+  },
+  "insights": {
+    "description": {
+      "className": "hidden",
+      "color": "#625b5b",
+      "text": ""
+    },
+    "items": [
+      {
+        "className": "",
+        "date": "Mar 12, 2026",
+        "title": "5 Signs your cat needs teeth cleaning care",
+        "id": 1,
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785329868/uc2scljbrs77aqz8cwub.webp"
+      },
+      {
+        "className": "",
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785329929/vnl7k9704keaakflcrez.webp",
+        "title": "How often should you clean dog teeth?",
+        "id": 2,
+        "date": "Apr 5, 2026"
+      },
+      {
+        "image": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785329976/g1hneotjio4gufr4vyh5.webp",
+        "title": "Keeping your pet calm during cleaning",
+        "className": "",
+        "date": "May 3, 2026",
+        "id": 3
+      }
+    ],
+    "heading": {
+      "color": "#1e0c05",
+      "className": "",
+      "text": "Teeth Cleaning Insights"
+    },
+    "cardDateBg": "#30652c",
+    "cardTitle": "#1e0c05",
+    "bg": "#ffffff",
+    "section": {
+      "className": "hidden",
+      "bg": "#ffffff"
+    },
+    "cardDateText": "#ffffff",
+    "cardBg": "#ffffff",
+    "descColor": "#625b5b",
+    "styling": {
+      "className": "",
+      "cardDateText": "#ffffff",
+      "cardDateBg": "#994500",
+      "cardBg": "#ffffff",
+      "cardTitle": "#1e0c05"
+    },
+    "headingColor": "#1e0c05"
+  },
+  "comparison": {
+    "headingColor": "#1e0c05",
+    "rightIcon": "#ffffff",
+    "leftText": "#000000",
+    "vsBadge": {
+      "text": "#ffffff",
+      "bg": "#30652c",
+      "className": "hidden"
+    },
+    "leftColumn": {
+      "bg": "#faf3ec",
+      "offers": [
+        "Gentle, patient approach",
+        "We work completely at your pet’s individual pace",
+        "Plenty of time to build genuine trust with our team",
+        "Calm, one-on-one, and distraction-free experience",
+        "Thorough attention and care given to every single tooth",
+        "Your pet's comfort and safety always comes first"
+      ],
+      "iconColor": "#994500",
+      "textColor": "#1e0c05",
+      "className": "w-full max-w-3xl mx-auto rounded-[22px] border-none shadow-md"
+    },
+    "heading": {
+      "color": "#1e0c05",
+      "text": "Why Pet Parents Choose Us",
+      "className": ""
+    },
+    "petocareOffers": [
+      "Gentle, patient approach",
+      "We work at your pet’s pace",
+      "Plenty of time to build trust",
+      "Calm, one-on-one experience",
+      "Thorough attention to every tooth",
+      "Comfort always comes first"
+    ],
+    "rightColumn": {
+      "bg": "#994500",
+      "offers": [
+        "Harsh chemicals or extreme stress",
+        "Noisy, rushed environments",
+        "Unnecessary invasive procedures"
+      ],
+      "className": "hidden",
+      "iconColor": "#ffffff",
+      "textColor": "#ffffff"
+    },
+    "description": {
+      "color": "#625b5b",
+      "text": "We focus on quality over speed and attention to detail. Our calm environment ensures your pet feels completely safe.",
+      "className": "hidden"
+    },
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
+    },
+    "rightText": "#ffffff",
+    "vsBg": "#5c3617",
+    "leftIcon": "#000000",
+    "bg": "#ffffff",
+    "otherOffers": [
+      "Harsh chemicals or extreme stress",
+      "Stressful and noisy environments"
+    ],
+    "descColor": "#625b5b",
+    "vsText": "#ffffff",
+    "leftBg": "#ffffff",
+    "rightBg": "#30652c"
+  },
+  "disclaimer": "Important Notice: The Dog & Cat Teeth Cleaning Boutique is not a veterinary practice, and our services do not replace veterinary care. We do not diagnose, treat, or provide medical care for any health condition, and we do not prescribe or recommend prescription medications. We always recommend that pet owners maintain regular veterinary visits and seek veterinary care whenever they have concerns about their pet’s health.",
+  "about": {
+    "image": {
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1786206018/prze0z6jc0m4g0ssgu8v.avif",
+      "className": "scale-105 rounded-[30px]"
+    },
+    "cta": {
+      "href": "#services",
+      "className": "hidden",
+      "label": "About Our Boutique",
+      "text": "#ffffff",
+      "bg": "#994500"
+    },
+    "featuresList": {
+      "className": "",
+      "featureIconColor": "#994500",
+      "featureColor": "#000000",
+      "features": [
+        "Quality over speed with no shortcuts",
+        "Dedicated, one-on-one focus",
+        "A calm environment you can trust"
+      ]
+    },
+    "descColor": "#000000",
+    "bg": "#ffffff",
+    "featureColor": "#000000",
+    "headingColor": "#000000",
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
+    },
+    "featureIconColor": "#30652c",
+    "features": [
+      "Specializing in highly anxious, rescue, and senior pets",
+      "A distraction-free, quiet, and hygienic environment",
+      "We never rush—we work completely at your pet's pace"
+    ],
+    "heading": {
+      "color": "#000000",
+      "text": "Trust and Comfort",
+      "className": ""
+    },
+    "description": {
+      "color": "#000000",
+      "className": "whitespace-pre-line text-justify",
+      "text": "We understand that every dog is different. We work with dogs who may be nervous, anxious, visually impaired, living with diabetes, seniors, or those with other health issues. \n\nOne of the questions we hear most often is, “How do you keep my dog still?” The answer is simple: we don’t force them to stay in one position.\n\nWe work with each pet in the position where they feel most comfortable. If they want to stand, we stand. If they prefer to sit, we sit. If they feel more comfortable on the floor or on their favourite mat, we move with them. We also have a large, comfortable dog bed and a soft, welcoming tabletop, giving us different options to create a relaxed experience. \n\nFor our feline friends, we use a soft, 100% cotton towel to gently swaddle them, keeping their front paws safely tucked in while allowing them to remain comfortable and secure throughout their teeth cleaning."
+    }
+  },
+  "ctaSection": {
+    "section": {
+      "bg": "#faf3ec",
+      "className": ""
+    },
+    "description": {
+      "color": "#000000",
+      "text": "Nothing beats seeing your pet's clean, fresh-smelling smile run to you.",
+      "className": ""
+    },
+    "image": {
+      "src": "https://res.cloudinary.com/doscyny4j/image/upload/v1789905465/nexpetcare_uploads/rpssx39fxezuq4bjpezw.avif",
+      "className": ""
+    },
+    "descColor": "#ffffff",
+    "bg": "#30652c",
+    "headingColor": "#ffffff",
+    "cta": {
+      "label": "Book A Cleaning",
+      "className": "",
+      "text": "#ffffff",
+      "href": "#contact",
+      "bg": "#994500"
+    },
+    "heading": {
+      "className": "",
+      "text": "Book a session & see the smile difference today",
+      "color": "#1e0c05"
+    }
+  },
+  "statsBanner": {
+    "rating": {
+      "stars": 5,
+      "className": "cursor-pointer hover:opacity-80 transition-opacity",
+      "starColor": "#ffee00",
+      "labelColor": "#fffaf8",
+      "max": "/5",
+      "label": "5-Star 1000+ smiles",
+      "href": "https://www.google.com/search?q=The+Dog+%26+Cat+Teeth+Cleaning+Boutique+Burlington#lrd=0x882c9d2e4ba51f55:0xbd60a117790075ab,3",
+      "scoreColor": "#fdfdfd",
+      "score": "5.0"
+    },
+    "headingColor": "#fdfdfd",
+    "section": {
+      "className": "",
+      "bg": "#5e3819"
+    },
+    "experience": {
+      "subColor": "#fffaf8",
+      "subtitle": "Stress-free: We can come to you!",
+      "iconColor": "#ffffff",
+      "title": "In-Home Service Available",
+      "className": "hidden",
+      "titleColor": "#fdfdfd"
+    },
+    "heading": {
+      "className": "",
+      "color": "#fdfdfd",
+      "text": "Trusted by Pet Owners in Southern Ontario for ALL-NATURAL Care."
+    },
+    "bg": "#5e3819"
+  },
+  "gallery": {
+    "bg": "#ffffff",
+    "heading": {
+      "text": "See it to believe it",
+      "className": "",
+      "color": "#1e0c05"
+    },
+    "description": {
+      "className": "",
+      "color": "#000000",
+      "text": "Every photo shows care and skill. Browse our gallery to see our natural cleaning difference — one smile at a time."
+    },
+    "badgeText": "#ffffff",
+    "section": {
+      "className": "",
+      "bg": "#ffffff"
+    },
+    "badgeBg": "#5e3819",
+    "descColor": "#000000",
+    "styling": {
+      "badgeBg": "#994500",
+      "arrowColor": "#994500",
+      "badgeText": "#ffffff",
+      "className": ""
+    },
+    "headingColor": "#1e0c05",
+    "arrowColor": "#5e3819",
+    "items": [
+      {
+        "className": "",
+        "id": 1,
+        "after": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785327881/hvvjlgcxmbk8sk3mdfio.avif",
+        "alt": "Golden Retriever teeth cleaning",
+        "before": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1785327872/nhdnpsclrvrunw2i5jul.avif"
+      },
+      {
+        "alt": "Long-haired cat teeth cleaning",
+        "after": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1787910592/ygxxpemml9l3svgf5ikp.png",
+        "className": "",
+        "before": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1787910589/ygksjwhxrj7whs7olso7.png",
+        "id": 2
+      },
+      {
+        "id": 3,
+        "after": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1787910601/h2m0db5odkz5qbgkewyo.png",
+        "className": "",
+        "before": "https://res.cloudinary.com/doscyny4j/image/upload/f_auto,q_auto/v1787910597/kjrumlfau4rmmsuzraua.png",
+        "alt": "Poodle teeth cleaning"
+      }
+    ]
   }
 }
