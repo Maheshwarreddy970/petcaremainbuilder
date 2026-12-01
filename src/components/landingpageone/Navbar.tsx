@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
-import { useInView } from "react-intersection-observer";
 import {
   Home,
   Briefcase,
@@ -35,17 +34,35 @@ const ICON_MAP: Record<string, any> = {
   ShieldCheck: ShieldCheck
 };
 
+// 🔥 How many pixels the user must scroll before the navbar blur kicks in
+const SCROLL_THRESHOLD = 10;
+
+// Adds an alpha channel to a 6-digit hex color. Falls back to translucent white
+// for anything else (e.g. "transparent", "rgb(...)") so the blur is always visible.
+const withAlpha = (color: string, alpha: number) => {
+  const c = (color || "").trim();
+  if (/^#[0-9a-f]{6}$/i.test(c)) {
+    const a = Math.round(alpha * 255).toString(16).padStart(2, "0");
+    return `${c}${a}`;
+  }
+  return `rgba(255, 255, 255, ${alpha})`;
+};
+
 export default function Navbar({ data }: { data: any }) {
   const pathname = usePathname();
-  const { ref, inView } = useInView({ threshold: 0, initialInView: true });
-  const isScrolled = !inView;
+
+  // 🚀 Becomes true as soon as the user scrolls a few pixels (no more waiting for section two)
+  const [isScrolled, setIsScrolled] = useState(false);
 
   // 🚀 Track URL Hash for `#gallery`, `#services`, `#reviews`, etc.
   const [activeHash, setActiveHash] = useState("");
 
   useEffect(() => {
-    // Scroll-Spy Logic
     const handleScroll = () => {
+      // 1️⃣ Navbar blur state
+      setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
+
+      // 2️⃣ Scroll-Spy Logic
       const sections = document.querySelectorAll("section[id]");
       let currentSectionId = "";
 
@@ -59,23 +76,23 @@ export default function Navbar({ data }: { data: any }) {
         }
       });
 
-      // 🔥 CRITICAL FIX: If we are at the very top, force the highlight to the first section (e.g., #home)
+      // 🔥 If we are at the very top, force the highlight to the first section (e.g., #home)
       if (window.scrollY < 100) {
         const firstSection = sections[0];
         currentSectionId = firstSection ? `#${firstSection.id}` : "/";
       }
 
-      if (currentSectionId && currentSectionId !== activeHash) {
-        setActiveHash(currentSectionId);
+      if (currentSectionId) {
+        setActiveHash((prev) => (prev === currentSectionId ? prev : currentSectionId));
       }
     };
 
-    // Run once on mount to set the initial highlight immediately
+    // Run once on mount to set the initial state immediately
     handleScroll();
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [activeHash]);
+  }, []);
 
   if (!data) return null;
 
@@ -86,6 +103,9 @@ export default function Navbar({ data }: { data: any }) {
   const navBg = data.section?.bg || data.bg || "transparent";
   const linkColor = data.styling?.linkColor || data.linkColor || "#625b5b";
   const hoverColor = data.styling?.linkHoverColor || data.linkHoverColor || "#1e0c05";
+
+  // Frosted-glass styles shared by the desktop + mobile top bars
+  const blurValue = "blur(16px) saturate(180%)";
 
   const getIcon = (iconName?: string, fallbackIndex: number = 0) => {
     if (!iconName) {
@@ -98,14 +118,15 @@ export default function Navbar({ data }: { data: any }) {
 
   return (
     <>
-      <div ref={ref} className="absolute top-0 left-0 w-full h-screen pointer-events-none -z-10 bg-transparent" />
-
       {/* DESKTOP TOP NAVIGATION */}
       <nav
         className={cn("hidden md:block fixed top-0 left-0 w-full z-50 transition-all duration-300", data.section?.className)}
         style={{
-          backgroundColor: isScrolled ? '#ffffff' : 'transparent',
-          backdropFilter: isScrolled ? 'blur(16px)' : 'none',
+          // Translucent (not solid) background so the blur is actually visible
+          backgroundColor: isScrolled ? "rgba(255, 255, 255, 0.7)" : "transparent",
+          backdropFilter: isScrolled ? blurValue : "none",
+          WebkitBackdropFilter: isScrolled ? blurValue : "none",
+          borderBottom: isScrolled ? `1px solid ${hoverColor}15` : "1px solid transparent",
           '--nav-link': linkColor,
           '--nav-hover': hoverColor
         } as React.CSSProperties}
@@ -185,8 +206,9 @@ export default function Navbar({ data }: { data: any }) {
       <div
         className={cn("fixed top-0 left-0 w-full z-40 p-4 transition-all duration-300 md:hidden", data.section?.className)}
         style={{
-          backgroundColor: isScrolled ? `${navBg}E6` : 'transparent',
-          backdropFilter: isScrolled ? 'blur(16px)' : 'none'
+          backgroundColor: isScrolled ? withAlpha(navBg, 0.7) : 'transparent',
+          backdropFilter: isScrolled ? blurValue : 'none',
+          WebkitBackdropFilter: isScrolled ? blurValue : 'none'
         }}
       >
         <a href="/" aria-label="navmoblielogo" className={cn("relative flex items-center ", logo.className)}>
