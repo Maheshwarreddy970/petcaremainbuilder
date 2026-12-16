@@ -34,7 +34,7 @@ const ICON_MAP: Record<string, any> = {
   ShieldCheck: ShieldCheck
 };
 
-// 🔥 How many pixels the user must scroll before the navbar blur kicks in
+// 🔥 How many pixels the user must scroll before the navbar blur fades in
 const SCROLL_THRESHOLD = 10;
 
 // Adds an alpha channel to a 6-digit hex color. Falls back to translucent white
@@ -51,18 +51,20 @@ const withAlpha = (color: string, alpha: number) => {
 export default function Navbar({ data }: { data: any }) {
   const pathname = usePathname();
 
-  // 🚀 Becomes true as soon as the user scrolls a few pixels (no more waiting for section two)
+  // 🚀 True as soon as the user scrolls a few pixels
   const [isScrolled, setIsScrolled] = useState(false);
 
   // 🚀 Track URL Hash for `#gallery`, `#services`, `#reviews`, etc.
   const [activeHash, setActiveHash] = useState("");
 
   useEffect(() => {
-    const handleScroll = () => {
-      // 1️⃣ Navbar blur state
+    let rafId = 0;
+
+    const update = () => {
+      // 1️⃣ Navbar blur state (React skips the re-render if the value didn't change)
       setIsScrolled(window.scrollY > SCROLL_THRESHOLD);
 
-      // 2️⃣ Scroll-Spy Logic
+      // 2️⃣ Scroll-Spy Logic (read-only, never touches other sections)
       const sections = document.querySelectorAll("section[id]");
       let currentSectionId = "";
 
@@ -70,13 +72,12 @@ export default function Navbar({ data }: { data: any }) {
         const sectionTop = (section as HTMLElement).offsetTop;
         const sectionHeight = section.clientHeight;
 
-        // If the scroll position is within this section
         if (window.scrollY >= sectionTop - 150 && window.scrollY < sectionTop + sectionHeight - 150) {
           currentSectionId = `#${section.id}`;
         }
       });
 
-      // 🔥 If we are at the very top, force the highlight to the first section (e.g., #home)
+      // 🔥 At the very top, force the highlight to the first section (e.g., #home)
       if (window.scrollY < 100) {
         const firstSection = sections[0];
         currentSectionId = firstSection ? `#${firstSection.id}` : "/";
@@ -87,11 +88,25 @@ export default function Navbar({ data }: { data: any }) {
       }
     };
 
-    // Run once on mount to set the initial state immediately
-    handleScroll();
+    // Throttle to one update per animation frame so scrolling stays smooth
+    const onScroll = () => {
+      if (rafId) return;
+      rafId = requestAnimationFrame(() => {
+        rafId = 0;
+        update();
+      });
+    };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    // Run once on mount to set the initial state immediately
+    update();
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (rafId) cancelAnimationFrame(rafId);
+    };
   }, []);
 
   if (!data) return null;
@@ -104,8 +119,20 @@ export default function Navbar({ data }: { data: any }) {
   const linkColor = data.styling?.linkColor || data.linkColor || "#625b5b";
   const hoverColor = data.styling?.linkHoverColor || data.linkHoverColor || "#1e0c05";
 
-  // Frosted-glass styles shared by the desktop + mobile top bars
-  const blurValue = "blur(16px) saturate(180%)";
+  /**
+   * 🧊 Isolated glass layer.
+   * The blur lives on its own absolutely-positioned layer INSIDE the fixed bar,
+   * so it never touches the hero section, the page layout, or the nav's own
+   * children (no layout shift, no containing-block side effects, no blurred links).
+   * We fade its opacity instead of toggling the filter, which is smooth and cheap.
+   */
+  const glassLayer = (background: string): React.CSSProperties => ({
+    backgroundColor: background,
+    backdropFilter: "blur(14px)",
+    WebkitBackdropFilter: "blur(14px)",
+    opacity: isScrolled ? 1 : 0,
+    transition: "opacity 300ms ease"
+  });
 
   const getIcon = (iconName?: string, fallbackIndex: number = 0) => {
     if (!iconName) {
@@ -120,17 +147,19 @@ export default function Navbar({ data }: { data: any }) {
     <>
       {/* DESKTOP TOP NAVIGATION */}
       <nav
-        className={cn("hidden md:block fixed top-0 left-0 w-full z-50 transition-all duration-300", data.section?.className)}
+        className={cn("hidden md:block fixed top-0 left-0 w-full z-50", data.section?.className)}
         style={{
-          // Translucent (not solid) background so the blur is actually visible
-          backgroundColor: isScrolled ? "rgba(255, 255, 255, 0.7)" : "transparent",
-          backdropFilter: isScrolled ? blurValue : "none",
-          WebkitBackdropFilter: isScrolled ? blurValue : "none",
-          borderBottom: isScrolled ? `1px solid ${hoverColor}15` : "1px solid transparent",
           '--nav-link': linkColor,
           '--nav-hover': hoverColor
         } as React.CSSProperties}
       >
+        {/* Glass background (behind content, ignores clicks) */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 pointer-events-none"
+          style={glassLayer("rgba(255, 255, 255, 0.65)")}
+        />
+
         <div className="px-6 md:px-12 lg:px-24 xl:px-40 py-3 flex items-center justify-between relative">
 
           {/* LOGO */}
@@ -204,13 +233,15 @@ export default function Navbar({ data }: { data: any }) {
 
       {/* MOBILE TOP HEADER */}
       <div
-        className={cn("fixed top-0 left-0 w-full z-40 p-4 transition-all duration-300 md:hidden", data.section?.className)}
-        style={{
-          backgroundColor: isScrolled ? withAlpha(navBg, 0.7) : 'transparent',
-          backdropFilter: isScrolled ? blurValue : 'none',
-          WebkitBackdropFilter: isScrolled ? blurValue : 'none'
-        }}
+        className={cn("fixed top-0 left-0 w-full z-40 p-4 md:hidden", data.section?.className)}
       >
+        {/* Glass background (behind content, ignores clicks) */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 pointer-events-none"
+          style={glassLayer(withAlpha(navBg, 0.7))}
+        />
+
         <a href="/" aria-label="navmoblielogo" className={cn("relative flex items-center ", logo.className)}>
           {logo.src ? (
             <img
