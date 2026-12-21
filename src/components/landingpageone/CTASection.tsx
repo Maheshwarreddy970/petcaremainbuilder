@@ -1,16 +1,26 @@
 import React from 'react';
 import { cn } from '@/lib/utils';
 import SmartHeading from '../ui/SmartHeading';
+import { optimizeCloudinaryImage } from '@/lib/optimize-image';
 
 export default function CtaSection({ data }: { data: any }) {
     if (!data) return null;
     const gradientBg = data.section?.bg || data.bg || '#faf3ec';
+    const rawImage = data.image?.src || (typeof data.image === 'string' ? data.image : '');
 
     return (
         <section id='cta' className={cn("relative w-full overflow-hidden px-6 py-20 md:px-12 md:py-32 lg:px-20", data.section?.className)} style={{ backgroundColor: gradientBg }}>
             <div className="absolute inset-0 z-0">
-                {(data.image?.src || data.image) && (
-                    <img className={cn("h-full w-full object-cover object-right md:object-center opacity-60 mix-blend-multiply", data.image?.className)} src={data.image?.src || data.image} alt="CTA Background" />
+                {rawImage && (
+                    <img
+                        className={cn("h-full w-full object-cover object-right md:object-center opacity-60 mix-blend-multiply", data.image?.className)}
+                        src={optimizeCloudinaryImage(rawImage, 1200)}
+                        alt="CTA Background"
+                        width={1200}
+                        height={600}
+                        loading="lazy"
+                        decoding="async"
+                    />
                 )}
                 <div className="absolute inset-0 pointer-events-none" style={{ background: `linear-gradient(243deg, transparent 20%, ${gradientBg} 50%, ${gradientBg} 80%)` }} />
             </div>
@@ -23,7 +33,8 @@ export default function CtaSection({ data }: { data: any }) {
                             text={data.heading?.text || data.heading}
                             className={cn("font-medium text-4xl md:text-[48px] leading-[1.2] tracking-[-1.5px] mb-4", data.heading?.className)}
                             style={{ color: data.heading?.color || data.headingColor }}
-                        />                        <p className={cn("text-pretty font-sans text-base leading-relaxed sm:text-lg", data.description?.className)} style={{ color: data.description?.color || data.descColor }} dangerouslySetInnerHTML={{ __html: data.description?.text || data.description || "" }} />
+                        />
+                        <p className={cn("text-pretty font-sans text-base leading-relaxed sm:text-lg", data.description?.className)} style={{ color: data.description?.color || data.descColor }} dangerouslySetInnerHTML={{ __html: data.description?.text || data.description || "" }} />
                     </div>
 
                     <div className={data.cta?.className}>

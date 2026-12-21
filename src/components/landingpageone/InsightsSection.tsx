@@ -1,13 +1,13 @@
 import React from 'react';
 import { cn } from '@/lib/utils';
 import SmartHeading from '../ui/SmartHeading';
+import { optimizeCloudinaryImage } from '@/lib/optimize-image';
 
 export default function InsightsSection({ data }: { data: any }) {
     if (!data) return null;
 
     const insights = data.items || [];
 
-    // 🔥 FIX: Safely extract text. If it is exactly "", it won't accidentally render the object!
     const headingText = data.heading?.text !== undefined ? data.heading.text : data.heading;
     const descText = data.description?.text !== undefined ? data.description.text : data.description;
 
@@ -34,8 +34,12 @@ export default function InsightsSection({ data }: { data: any }) {
                                 <div className="relative w-full aspect-[408/252] rounded-2xl overflow-hidden mb-6 shadow-sm border border-gray-100">
                                     {insight.image && (
                                         <img
-                                            src={insight.image}
+                                            src={optimizeCloudinaryImage(insight.image, 600)}
                                             alt={insight.title || "Blog Post"}
+                                            width={408}
+                                            height={252}
+                                            loading="lazy"
+                                            decoding="async"
                                             className="object-cover w-full h-full transition-transform duration-500 ease-out group-hover:scale-105"
                                         />
                                     )}
